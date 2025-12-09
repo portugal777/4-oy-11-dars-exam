@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="user-row">
+        <div class="user-left">
+          <input id="username" type="text" placeholder="Your name (required to add/delete)" autocomplete="off" />
+          <button id="set-user" title="Set user">Set</button>
+          <button id="clear-user" title="Clear user" class="small muted">Sign out</button>
+        </div>
+        <div class="user-right">
+          <span id="current-user" class="current-user">Not signed-in</span>
+        </div>
+      </div>
+
+      <h1>TODOLIST</h1>
+      <p class="subtitle">what needs to be done?</p>
+    </header>
+
+    <section class="input-row">
+      <input id="new-task" type="text" placeholder="Add a new task..." autocomplete="off" />
+      <button id="add-btn" title="Add task">+</button>
+    </section>
+
+    <section class="todo-wrap">
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+
+    <footer class="footer">
+      <div class="progress" id="progress">0 of 0 tasks done</div>
+      <div class="actions">
+        <button id="clear-completed">Remove checked (only yours)</button>
+      </div>
+    </footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
